@@ -2,28 +2,28 @@
 class Woma < Formula
   desc "Find, inspect and clean up git worktrees"
   homepage "https://github.com/carlosrberto/woma"
-  version "0.1.1"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/carlosrberto/woma/releases/download/v0.1.1/woma_0.1.1_darwin_arm64.tar.gz"
-      sha256 "7ceb93c87c27ea37bde4ee5170d02892f2125f6b2af9b09524bfff10a2807197"
+      url "https://github.com/carlosrberto/woma/releases/download/v0.2.0/woma_0.2.0_darwin_arm64.tar.gz"
+      sha256 "6309fdac94cee717a7334cce36f46ba8cefb033a90ddd56b466f27cf090bd1fb"
     end
     on_intel do
-      url "https://github.com/carlosrberto/woma/releases/download/v0.1.1/woma_0.1.1_darwin_amd64.tar.gz"
-      sha256 "2b8889e87a31b9f55e6b00b4dba0513d6ece09f6ca89128ca3eaf35f1fda6cad"
+      url "https://github.com/carlosrberto/woma/releases/download/v0.2.0/woma_0.2.0_darwin_amd64.tar.gz"
+      sha256 "cccbfb77c5632a86e520453609141b7f4bbf4de8f4e8328d6e6b3148ec8b61f9"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/carlosrberto/woma/releases/download/v0.1.1/woma_0.1.1_linux_arm64.tar.gz"
-      sha256 "2f4e9b2a1a3f49d1391adf0bea88d927b9db7bcef30b612c59cc8f8ca7c026f6"
+      url "https://github.com/carlosrberto/woma/releases/download/v0.2.0/woma_0.2.0_linux_arm64.tar.gz"
+      sha256 "4e99ce1479ba6219d06c8d7845faf4c78ce3409214b3a1984b87743435b7424c"
     end
     on_intel do
-      url "https://github.com/carlosrberto/woma/releases/download/v0.1.1/woma_0.1.1_linux_amd64.tar.gz"
-      sha256 "292091a6b64aefbb337efa4d52ad5f4d33969cce2a956a5c641cdee7ca4cfaec"
+      url "https://github.com/carlosrberto/woma/releases/download/v0.2.0/woma_0.2.0_linux_amd64.tar.gz"
+      sha256 "4074625a7e5f3b9806a46e9bb13b337f27fe208fdcb838cff29329260467ff7b"
     end
   end
 
